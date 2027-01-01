@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>接收进度 · 刷题中心</title>
+<style>
+:root{--bg:#0d1117;--bg-elev:#161b22;--bg-elev2:#21262d;--bg-hover:#2d333b;--border:#30363d;--text:#e6edf3;--text-dim:#8b949e;--green:#22c55e;--red:#ef4444;--blue:#58a6ff;}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.6}
+.container{max-width:640px;margin:0 auto;padding:32px 16px 60px}
+h1{font-size:24px;margin:0 0 6px;font-weight:600}
+.subtitle{color:var(--text-dim);font-size:14px;margin-bottom:24px}
+.section-title{font-size:15px;font-weight:600;margin:24px 0 10px}
+.card{background:var(--bg-elev);border:1px solid var(--border);border-radius:12px;padding:18px}
+#code-input{display:block;width:100%;padding:16px;font-size:32px;font-family:ui-monospace,monospace;text-align:center;letter-spacing:14px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;outline:none}
+#code-input:focus{border-color:var(--blue)}
+.btn-primary{display:block;width:100%;margin-top:14px;padding:12px;font:inherit;font-size:15px;font-weight:600;background:var(--blue);color:#0d1117;border:none;border-radius:8px;cursor:pointer}
+.btn-primary:hover{opacity:.9}
+.btn-primary:disabled{opacity:.5;cursor:not-allowed}
+.error{margin-top:16px;padding:12px 16px;background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;color:var(--red);font-size:14px}
+.success{margin-top:16px;padding:20px;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.4);border-radius:10px;text-align:center}
+.success-title{font-size:18px;font-weight:600;color:var(--green);margin-bottom:8px}
+.success-detail{font-size:14px;color:var(--text-dim)}
+.hint{background:var(--bg-elev);border:1px solid var(--border);border-radius:8px;padding:12px 16px;font-size:13px;color:var(--text-dim)}
+.back-link{display:inline-block;margin-top:20px;color:var(--text-dim);font-size:13px;text-decoration:none}
+.back-link:hover{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>接收进度</h1>
+  <div class="subtitle">输入发送方设备上的 6 位传输码</div>
+
+  <div class="card">
+    <input id="code-input" type="text" inputmode="numeric" maxlength="6"
+           placeholder="000000" autocomplete="off" autofocus>
+    <button class="btn-primary" id="btn-receive">接收</button>
+  </div>
+
+  <div id="result"></div>
+
+  <div class="section-title">说明</div>
+  <div class="hint">
+    <strong>将覆盖本机的同名刷题记录。</strong><br>
+    如果本机已有进度，会被发送方的数据完全覆盖。
+  </div>
+
+  <a class="back-link" href="/">← 返回刷题中心</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const input = document.getElementById('code-input');
+  const btn = document.getElementById('btn-receive');
+
+  input.addEventListener('input', () => {
+    input.value = input.value.replace(/\D/g, '').slice(0, 6);
+  });
+
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && input.value.length === 6) receive();
+  });
+
+  async function receive() {
+    const code = input.value.trim();
+    const result = document.getElementById('result');
+
+    if (!/^\d{6}$/.test(code)) {
+      result.innerHTML = '<div class="error">请输入 6 位数字传输码</div>';
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = '接收中...';
+    result.innerHTML = '';
+
+    try {
+      const res = await fetch('/api/receive', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ code })
+      });
+      const j = await res.json();
+      if (!res.ok) throw new Error(j.message || j.error || '接收失败');
+
+      if (j.v !== 1 || !j.data || typeof j.data !== 'object') {
+        throw new Error('数据格式不兼容');
+      }
+
+      let written = 0;
+      for (const [k, v] of Object.entries(j.data)) {
+        if (typeof v === 'string') { localStorage.setItem(k, v); written++; }
+      }
+
+      const ageMin = j.ts ? Math.round((Date.now() - j.ts) / 60000) : null;
+      result.innerHTML = `
+        <div class="success">
+          <div class="success-title">✓ 接收成功</div>
+          <div class="success-detail">
+            已写入 ${written} 项数据${ageMin !== null ? `（数据来自 ${ageMin} 分钟前）` : ''}<br>
+            即将跳转到刷题中心...
+          </div>
+        </div>`;
+
+      setTimeout(() => { location.href = '/'; }, 1500);
+    } catch (e) {
+      result.innerHTML = `<div class="error">${e.message}</div>`;
+      btn.disabled = false;
+      btn.textContent = '接收';
+    }
+  }
+
+  btn.addEventListener('click', receive);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生化刷题</title>
+<style>
+:root {
+  --bg: #0d1117;
+  --bg-elev: #161b22;
+  --bg-elev2: #21262d;
+  --bg-hover: #2d333b;
+  --border: #30363d;
+  --text: #e6edf3;
+  --text-dim: #8b949e;
+  --green: #22c55e;
+  --red: #ef4444;
+  --blue: #58a6ff;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 18px;
+  transition: background 0.15s;
+}
+button:hover { background: var(--bg-hover); }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+.screen { display: none; }
+.screen.active { display: block; }
+
+/* 模式界面 */
+#mode-screen {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+#mode-screen h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+.mode-sub {
+  color: var(--text-dim);
+  margin-bottom: 24px;
+}
+.mode-section {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.mode-section h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+  font-weight: 500;
+}
+.mode-section .hint {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin-top: 10px;
+  min-height: 1.5em;
+}
+.random-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.random-row input {
+  flex: 1;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  outline: none;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.random-row input:focus { border-color: var(--blue); }
+
+/* 范围选择 */
+.scope-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.scope-pill {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-elev2);
+  color: var(--text-dim);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: all 0.15s;
+  font-size: 14px;
+}
+.scope-pill:hover {
+  border-color: var(--bg-hover);
+  color: var(--text);
+}
+.scope-pill.selected {
+  background: rgba(88, 166, 255, 0.15);
+  border-color: var(--blue);
+  color: var(--blue);
+  font-weight: 500;
+}
+.scope-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+.scope-actions button {
+  padding: 6px 14px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+.scope-actions button:hover { color: var(--text); }
+
+/* 答题界面 */
+#topbar {
+  position: sticky;
+  top: 0;
+  background: rgba(13, 17, 23, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 16px;
+  z-index: 10;
+}
+.topbar-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#progress-track {
+  flex: 1;
+  height: 8px;
+  background: var(--bg-elev2);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+}
+#progress-green {
+  background: var(--green);
+  transition: width 0.3s ease;
+  height: 100%;
+  flex-shrink: 0;
+}
+#progress-red {
+  background: var(--red);
+  transition: width 0.3s ease;
+  height: 100%;
+  flex-shrink: 0;
+}
+#stats {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+#stats b {
+  color: var(--text);
+  font-weight: 600;
+}
+.back-btn {
+  background: transparent;
+  border: none;
+  padding: 6px 10px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+.back-btn:hover { color: var(--text); background: var(--bg-elev2); }
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px 100px;
+}
+
+.q-index {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+.q-stem {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+.q-stem u { text-decoration: underline; text-decoration-style: dashed; text-underline-offset: 3px; }
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--bg-elev);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+}
+.option:hover {
+  background: var(--bg-elev2);
+  border-color: var(--bg-hover);
+}
+.option .letter {
+  font-weight: 600;
+  color: var(--text-dim);
+  min-width: 20px;
+}
+.option .text {
+  flex: 1;
+  line-height: 1.5;
+}
+.option.excluded {
+  opacity: 0.3;
+}
+.option.excluded .letter,
+.option.excluded .text {
+  text-decoration: line-through;
+}
+.option.answered {
+  cursor: default;
+}
+.option.correct {
+  border-color: var(--green);
+  background: rgba(34, 197, 94, 0.12);
+}
+.option.correct .letter { color: var(--green); }
+.option.wrong {
+  border-color: var(--red);
+  background: rgba(239, 68, 68, 0.12);
+}
+.option.wrong .letter { color: var(--red); }
+.option.correct-reveal {
+  border-color: var(--green);
+  background: rgba(34, 197, 94, 0.08);
+}
+.option.correct-reveal .letter { color: var(--green); }
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(13, 17, 23, 0.95);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--border);
+  padding: 12px 16px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  z-index: 10;
+}
+
+.toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 28px;
+  font-size: 16px;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.25s;
+  z-index: 100;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+  text-align: center;
+}
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+</style>
+</head>
+<body>
+  <div id="mode-screen" class="screen active">
+    <h1>生化刷题</h1>
+    <div class="mode-sub">题库加载中...</div>
+
+    <div class="mode-section">
+      <h2>选择范围</h2>
+      <div class="scope-list" id="scope-list"></div>
+      <div class="scope-actions">
+        <button id="btn-select-all">全选</button>
+      </div>
+      <div class="hint" id="scope-hint"></div>
+    </div>
+
+    <div class="mode-section">
+      <h2>全量刷题</h2>
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <button id="btn-full">开始全量刷</button>
+        <button id="btn-reset-full" style="display:none">清空进度</button>
+      </div>
+      <div class="hint" id="full-hint"></div>
+    </div>
+
+    <div class="mode-section">
+      <h2>随机抽取</h2>
+      <div class="random-row">
+        <input type="number" id="random-n" min="1" value="20" placeholder="输入题数">
+        <button id="btn-random">开始</button>
+      </div>
+      <div class="hint" id="random-hint"></div>
+    </div>
+  </div>
+
+  <div id="quiz-screen" class="screen">
+    <div id="topbar">
+      <div class="topbar-inner">
+        <button class="back-btn" id="btn-back">← 返回</button>
+        <div id="progress-track">
+          <div id="progress-green"></div>
+          <div id="progress-red"></div>
+        </div>
+        <div id="stats">
+          <span>已刷 <b id="stat-answered">0/0</b></span>
+          <span>正确率 <b id="stat-accuracy">--</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="q-index" id="q-index"></div>
+      <div class="q-stem" id="q-stem"></div>
+      <div class="options" id="q-options"></div>
+    </div>
+
+    <div class="bottom-bar">
+      <button id="btn-prev">上一题</button>
+      <button id="btn-next">下一题</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+  (function() {
+    'use strict';
+
+    const STORAGE_KEY = 'shenghua_quiz_full_v1';
+    const DATA_URL = 'sh.json';
+    // 基础阶段（顺序即界面上的显示顺序）
+    // 新增「极光小金库」阶段：题库中该阶段题目约 160+ 道
+    let ALL_STAGES = ['一阶段', '二阶段', '三阶段', '四阶段', '极光小金库'];
+    const LONG_PRESS_MS = 500;
+    const AUTO_NEXT_DELAY = 600;
+
+    let questions = [];
+    let questionMap = {};
+    let currentSession = null;
+    let selectedStages = new Set(ALL_STAGES);
+
+    function $(id) { return document.getElementById(id); }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function showToast(msg, duration) {
+      duration = duration || 1400;
+      const el = $('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove('show'), duration);
+    }
+
+    function getQuestion(id) {
+      return questionMap[id];
+    }
+
+    // 兼容两种数据写法：stages:["..."]（数组） 或 stage:"..."（单个字符串）
+    function getStages(q) {
+      if (Array.isArray(q.stages) && q.stages.length > 0) return q.stages;
+      if (typeof q.stage === 'string' && q.stage) return [q.stage];
+      return [];
+    }
+
+    function getFilteredQuestions() {
+      return questions.filter(q => getStages(q).some(s => selectedStages.has(s)));
+    }
+
+    function sameScope(a, b) {
+      if (!a || !b) return false;
+      if (a.length !== b.length) return false;
+      const setA = new Set(a);
+      return b.every(x => setA.has(x));
+    }
+
+    function currentScopeArray() {
+      return ALL_STAGES.filter(s => selectedStages.has(s));
+    }
+
+    function getShuffledOptions(qId) {
+      const q = getQuestion(qId);
+      if (!q) return [];
+      const order = currentSession.optionOrder[qId];
+      if (!order) return [];
+      return order.map((origIdx, newIdx) => {
+        const o = q.options[origIdx];
+        return {
+          letter: String.fromCharCode(65 + newIdx),
+          text: o.text,
+          correct: (q.answer || '').toUpperCase().includes(String(o.letter || '').toUpperCase()),
+        };
+      });
+    }
+
+    function createFullSession(list) {
+      const order = shuffle(list.map(q => q.id));
+      const optionOrder = {};
+      for (const q of list) {
+        optionOrder[q.id] = shuffle(q.options.map((_, i) => i));
+      }
+      return {
+        mode: 'full',
+        scope: currentScopeArray(),
+        order,
+        optionOrder,
+        answers: {},
+        wrongIds: [],
+        excluded: {},
+        current: 0,
+      };
+    }
+
+    function createRandomSession(list, n) {
+      const picked = shuffle(list.map(q => q.id)).slice(0, n);
+      const optionOrder = {};
+      for (const id of picked) {
+        const q = getQuestion(id);
+        optionOrder[id] = shuffle(q.options.map((_, i) => i));
+      }
+      return {
+        mode: 'random',
+        scope: currentScopeArray(),
+        order: picked,
+        optionOrder,
+        answers: {},
+        wrongIds: [],
+        excluded: {},
+        current: 0,
+      };
+    }
+
+    function saveSession() {
+      if (!currentSession || currentSession.mode !== 'full') return;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          scope: currentSession.scope,
+          order: currentSession.order,
+          optionOrder: currentSession.optionOrder,
+          answers: currentSession.answers,
+          wrongIds: currentSession.wrongIds,
+          excluded: currentSession.excluded,
+          current: currentSession.current,
+        }));
+      } catch (e) {
+        console.warn('save failed:', e);
+      }
+    }
+
+    function loadFullSession() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return null;
+        const data = JSON.parse(raw);
+        return {
+          mode: 'full',
+          scope: data.scope || [],
+          order: data.order || [],
+          optionOrder: data.optionOrder || {},
+          answers: data.answers || {},
+          wrongIds: data.wrongIds || [],
+          excluded: data.excluded || {},
+          current: data.current || 0,
+        };
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function showScreen(name) {
+      document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+      $(name).classList.add('active');
+    }
+
+    function renderScopeList() {
+      const container = $('scope-list');
+      container.innerHTML = '';
+      ALL_STAGES.forEach(stage => {
+        const pill = document.createElement('div');
+        pill.className = 'scope-pill' + (selectedStages.has(stage) ? ' selected' : '');
+        pill.textContent = stage;
+        pill.addEventListener('click', () => {
+          if (selectedStages.has(stage)) {
+            if (selectedStages.size === 1) {
+              showToast('至少保留一个阶段');
+              return;
+            }
+            selectedStages.delete(stage);
+          } else {
+            selectedStages.add(stage);
+          }
+          renderScopeList();
+          updateModeScreen();
+        });
+        container.appendChild(pill);
+      });
+    }
+
+    function updateModeScreen() {
+      const filtered = getFilteredQuestions();
+      const count = filtered.length;
+      const scopeArr = currentScopeArray();
+
+      // 范围提示
+      if (scopeArr.length === 0) {
+        $('scope-hint').textContent = '请至少选择一个阶段';
+      } else if (scopeArr.length === ALL_STAGES.length) {
+        $('scope-hint').textContent = '当前范围：全部阶段 · 共 ' + count + ' 题';
+      } else {
+        $('scope-hint').textContent = '当前范围：' + scopeArr.join(' + ') + ' · 共 ' + count + ' 题';
+      }
+
+      // 全量刷状态
+      const saved = loadFullSession();
+      const btnFull = $('btn-full');
+      const btnReset = $('btn-reset-full');
+      const hint = $('full-hint');
+
+      const isScopeEmpty = scopeArr.length === 0;
+      const isCountZero = count === 0;
+
+      if (saved && saved.order.length > 0) {
+        const matchScope = sameScope(saved.scope, scopeArr);
+        const matchCount = saved.order.length === count;
+
+        if (matchScope && matchCount) {
+          const answered = Object.keys(saved.answers).length;
+          const total = saved.order.length;
+          const correct = Object.values(saved.answers).filter(a => a.correct).length;
+          const wrong = answered - correct;
+          btnFull.textContent = '继续全量刷';
+          btnReset.style.display = '';
+          hint.textContent = `已刷 ${answered}/${total} · 正确率 ${answered ? Math.round(correct / answered * 100) + '%' : '--'} · 错题 ${wrong}`;
+        } else {
+          const answered = Object.keys(saved.answers).length;
+          const total = saved.order.length;
+          btnFull.textContent = '开始全量刷';
+          btnReset.style.display = '';
+          hint.textContent = `上次范围：${(saved.scope || []).join(' + ') || '（未知）'}（已刷 ${answered}/${total}）。切换范围将重新开始。`;
+        }
+      } else {
+        btnFull.textContent = '开始全量刷';
+        btnReset.style.display = 'none';
+        hint.textContent = isScopeEmpty ? '请先选择范围' : `共 ${count} 题`;
+      }
+
+      btnFull.disabled = isScopeEmpty || isCountZero;
+      $('btn-random').disabled = isScopeEmpty || isCountZero;
+
+      // 随机提示
+      if (isScopeEmpty) {
+        $('random-hint').textContent = '请先选择范围';
+      } else if (isCountZero) {
+        $('random-hint').textContent = '当前范围内没有题目';
+      } else {
+        $('random-hint').textContent = `可抽取 1 - ${count} 题`;
+      }
+    }
+
+    function render() {
+      const s = currentSession;
+      if (!s) return;
+
+      const total = s.order.length;
+      const answered = Object.keys(s.answers).length;
+      const correctCount = Object.values(s.answers).filter(a => a.correct).length;
+      const wrongCount = answered - correctCount;
+
+      $('progress-green').style.width = (correctCount / total * 100) + '%';
+      $('progress-red').style.width = (wrongCount / total * 100) + '%';
+
+      $('stat-answered').textContent = answered + '/' + total;
+      $('stat-accuracy').textContent = answered === 0 ? '--' : Math.round(correctCount / answered * 100) + '%';
+
+      $('btn-prev').disabled = s.current === 0;
+      $('btn-next').disabled = s.current === total - 1;
+
+      const qId = s.order[s.current];
+      const q = getQuestion(qId);
+      if (!q) return;
+
+      $('q-index').textContent = '第 ' + (s.current + 1) + ' / ' + total + ' 题';
+      $('q-stem').innerHTML = q.stem || '';
+
+      const opts = getShuffledOptions(qId);
+      const ans = s.answers[qId];
+      const ex = new Set(s.excluded[qId] || []);
+
+      const container = $('q-options');
+      container.innerHTML = '';
+
+      opts.forEach((o, i) => {
+        const div = document.createElement('div');
+        div.className = 'option';
+
+        if (ex.has(i)) div.classList.add('excluded');
+
+        if (ans) {
+          div.classList.add('answered');
+          if (i === ans.selected) {
+            div.classList.add(ans.correct ? 'correct' : 'wrong');
+          } else if (o.correct && !ans.correct) {
+            div.classList.add('correct-reveal');
+          }
+        }
+
+        div.innerHTML = '<span class="letter">' + o.letter + '</span><span class="text">' + o.text + '</span>';
+        container.appendChild(div);
+
+        if (!ans) {
+          attachOptionEvents(div, i);
+        }
+      });
+    }
+
+    function attachOptionEvents(el, index) {
+      let pressTimer = null;
+
+      const start = () => {
+        if (pressTimer) return;
+        pressTimer = setTimeout(() => {
+          pressTimer = null;
+          toggleExclude(index);
+        }, LONG_PRESS_MS);
+      };
+
+      const end = () => {
+        if (pressTimer) {
+          clearTimeout(pressTimer);
+          pressTimer = null;
+          selectOption(index);
+        }
+      };
+
+      const cancel = () => {
+        if (pressTimer) {
+          clearTimeout(pressTimer);
+          pressTimer = null;
+        }
+      };
+
+      el.addEventListener('pointerdown', start);
+      el.addEventListener('pointerup', end);
+      el.addEventListener('pointerleave', cancel);
+      el.addEventListener('pointercancel', cancel);
+    }
+
+    function toggleExclude(index) {
+      const s = currentSession;
+      const qId = s.order[s.current];
+      if (s.answers[qId]) return;
+
+      const ex = new Set(s.excluded[qId] || []);
+      if (ex.has(index)) ex.delete(index); else ex.add(index);
+      s.excluded[qId] = [...ex];
+      saveSession();
+      render();
+    }
+
+    function selectOption(index) {
+      const s = currentSession;
+      const qId = s.order[s.current];
+      if (s.answers[qId]) return;
+
+      const ex = new Set(s.excluded[qId] || []);
+      if (ex.has(index)) return;
+
+      const opts = getShuffledOptions(qId);
+      const isCorrect = opts[index].correct;
+
+      s.answers[qId] = { correct: isCorrect, selected: index };
+      if (!isCorrect && s.wrongIds.indexOf(qId) === -1) {
+        s.wrongIds.push(qId);
+      }
+
+      saveSession();
+      render();
+
+      const answeredNow = Object.keys(s.answers).length;
+      if (answeredNow === s.order.length) {
+        setTimeout(() => showToast('全部完成'), AUTO_NEXT_DELAY + 100);
+        return;
+      }
+
+      if (isCorrect) {
+        setTimeout(() => {
+          if (!currentSession) return;
+          if (currentSession.order[currentSession.current] !== qId) return;
+          if (currentSession.current >= currentSession.order.length - 1) return;
+          goToQuestion(currentSession.current + 1);
+        }, AUTO_NEXT_DELAY);
+      }
+    }
+
+    function goToQuestion(index) {
+      currentSession.current = index;
+      saveSession();
+      render();
+      window.scrollTo(0, 0);
+    }
+
+    $('btn-select-all').addEventListener('click', () => {
+      selectedStages = new Set(ALL_STAGES);
+      renderScopeList();
+      updateModeScreen();
+    });
+
+    $('btn-full').addEventListener('click', () => {
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) {
+        showToast('请先选择范围');
+        return;
+      }
+
+      const scopeArr = currentScopeArray();
+      const saved = loadFullSession();
+
+      if (saved && saved.order.length > 0
+          && sameScope(saved.scope, scopeArr)
+          && saved.order.length === filtered.length) {
+        currentSession = saved;
+      } else {
+        if (saved && saved.order.length > 0) {
+          if (!confirm('切换范围将重新开始，确定？')) return;
+        }
+        currentSession = createFullSession(filtered);
+        saveSession();
+      }
+
+      showScreen('quiz-screen');
+      render();
+    });
+
+    $('btn-reset-full').addEventListener('click', () => {
+      if (!confirm('确定要清空全量刷的进度吗？')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      updateModeScreen();
+      showToast('已清空');
+    });
+
+    $('btn-random').addEventListener('click', () => {
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) {
+        showToast('请先选择范围');
+        return;
+      }
+      const n = parseInt($('random-n').value, 10);
+      if (!n || n < 1 || n > filtered.length) {
+        showToast('请输入 1-' + filtered.length + ' 之间的数字');
+        return;
+      }
+      currentSession = createRandomSession(filtered, n);
+      showScreen('quiz-screen');
+      render();
+    });
+
+    $('btn-back').addEventListener('click', () => {
+      saveSession();
+      currentSession = null;
+      updateModeScreen();
+      showScreen('mode-screen');
+    });
+
+    $('btn-prev').addEventListener('click', () => {
+      if (currentSession.current > 0) {
+        goToQuestion(currentSession.current - 1);
+      }
+    });
+
+    $('btn-next').addEventListener('click', () => {
+      if (currentSession.current < currentSession.order.length - 1) {
+        goToQuestion(currentSession.current + 1);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!currentSession) return;
+      if (e.key === 'ArrowLeft') {
+        if (currentSession.current > 0) goToQuestion(currentSession.current - 1);
+      } else if (e.key === 'ArrowRight') {
+        if (currentSession.current < currentSession.order.length - 1) {
+          goToQuestion(currentSession.current + 1);
+        }
+      }
+    });
+
+    async function init() {
+      try {
+        const res = await fetch(DATA_URL);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        questions = data;
+        questionMap = {};
+        for (const q of questions) questionMap[q.id] = q;
+
+        // 若题库中出现未登记的阶段名（例如「极光小金库」），自动补充到阶段列表
+        const known = new Set(ALL_STAGES);
+        for (const q of questions) {
+          for (const st of getStages(q)) {
+            if (st && !known.has(st)) {
+              known.add(st);
+              ALL_STAGES.push(st);
+            }
+          }
+        }
+
+        // 尝试从存储恢复范围选择
+        const saved = loadFullSession();
+        if (saved && saved.scope && saved.scope.length > 0) {
+          const restored = new Set(saved.scope.filter(s => ALL_STAGES.includes(s)));
+          if (restored.size > 0) selectedStages = restored;
+          else selectedStages = new Set(ALL_STAGES);
+        }
+
+        document.querySelector('.mode-sub').textContent = '题库共 ' + questions.length + ' 题';
+        renderScopeList();
+        updateModeScreen();
+      } catch (e) {
+        document.querySelector('.mode-sub').textContent = '题库加载失败: ' + e.message;
+        console.error(e);
+      }
+    }
+
+    init();
+  })();
+  </script>
+</body>
+</html>
