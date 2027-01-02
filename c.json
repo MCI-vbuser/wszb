@@ -1,0 +1,842 @@
+[
+  {
+    "neuron": "神经元；神经细胞"
+  },
+  {
+    "overload": "超负荷"
+  },
+  {
+    "juggle": "同时应付（好几件事）"
+  },
+  {
+    "empathetic": "有同感的；能理解他人感受的"
+  },
+  {
+    "prey": "受害者"
+  },
+  {
+    "sheer": "完全的；绝对的"
+  },
+  {
+    "stray": "走失的；偏离的；意外的"
+  },
+  {
+    "three-ring circus": "热闹非凡的地方（场面）"
+  },
+  {
+    "tumble": "倒塌；崩溃"
+  },
+  {
+    "spin": "快速旋转"
+  },
+  {
+    "diabetes": "糖尿病"
+  },
+  {
+    "hypertension": "高血压"
+  },
+  {
+    "cholesterol": "胆固醇"
+  },
+  {
+    "medication": "药物；药物治疗"
+  },
+  {
+    "consultation": "咨询；（尤指医生的）面诊"
+  },
+  {
+    "glucose": "葡萄糖"
+  },
+  {
+    "strain": "紧张（尤指肌肉拉伤）；损伤；株；品种；品系"
+  },
+  {
+    "enzyme": "酶"
+  },
+  {
+    "nutritionist": "营养学家"
+  },
+  {
+    "podiatrist": "足病医生"
+  },
+  {
+    "bisphosphonate": "二膦酸盐"
+  },
+  {
+    "osteoporosis": "骨质疏松（症）"
+  },
+  {
+    "mammogram": "乳房 X 线照片"
+  },
+  {
+    "colonoscopy": "结肠镜检查（术）"
+  },
+  {
+    "smear": "涂片"
+  },
+  {
+    "tetanus": "破伤风"
+  },
+  {
+    "booster": "增效剂"
+  },
+  {
+    "vaccine": "疫苗"
+  },
+  {
+    "pneumonia": "肺炎"
+  },
+  {
+    "train of thought": "一连串的念头"
+  },
+  {
+    "keep sb./sth. at bay": "防止；遏制"
+  },
+  {
+    "sensation": "感觉"
+  },
+  {
+    "prescription": "处方"
+  },
+  {
+    "precarious": "不稳定的"
+  },
+  {
+    "unhinge": "使失常；使失去平衡；打乱；使失去理智"
+  },
+  {
+    "barrel": "高速移动"
+  },
+  {
+    "allotted": "分配的"
+  },
+  {
+    "coverage": "承保范围；保险金额"
+  },
+  {
+    "debunk": "揭穿"
+  },
+  {
+    "multitasking": "多任务处理"
+  },
+  {
+    "microprocessor": "微处理器"
+  },
+  {
+    "simultaneous": "同时发生的"
+  },
+  {
+    "algorithm": "算法"
+  },
+  {
+    "zip": "快速移动"
+  },
+  {
+    "resident": "住院医生"
+  },
+  {
+    "lawsuit": "诉讼"
+  },
+  {
+    "swirl": "混乱；纷乱"
+  },
+  {
+    "perpetual": "永久的；不断的"
+  },
+  {
+    "auxiliary": "辅助的"
+  },
+  {
+    "boil down to": "归结为"
+  },
+  {
+    "entertain": "考虑；心存；怀有"
+  },
+  {
+    "prioritize": "优先考虑"
+  },
+  {
+    "trade-off": "平衡；妥协"
+  },
+  {
+    "reboot": "重新启动"
+  },
+  {
+    "tinge": "一点；一丝"
+  },
+  {
+    "reassuring": "安慰的"
+  },
+  {
+    "omniscient": "无所不知的"
+  },
+  {
+    "extravagance": "奢侈"
+  },
+  {
+    "paracetamol": "扑热息痛（解热镇痛药）"
+  },
+  {
+    "tablet": "药片"
+  },
+  {
+    "childproof": "对儿童安全的"
+  },
+  {
+    "dictum": "格言；宣言"
+  },
+  {
+    "corollary": "必然结果"
+  },
+  {
+    "vanquish": "击败；征服"
+  },
+  {
+    "microbial": "微生物的"
+  },
+  {
+    "vulnerable": "易受伤的；脆弱的"
+  },
+  {
+    "intervene": "干预"
+  },
+  {
+    "squabble": "争吵"
+  },
+  {
+    "flu": "流行性感冒"
+  },
+  {
+    "death toll": "死亡总人数"
+  },
+  {
+    "testify": "作证"
+  },
+  {
+    "antibiotic": "抗生素"
+  },
+  {
+    "flush": "注满；脸红"
+  },
+  {
+    "penicillin": "青霉素"
+  },
+  {
+    "polio": "脊髓灰质炎；小儿麻痹症"
+  },
+  {
+    "heady": "令人陶醉的；使人飘然的"
+  },
+  {
+    "affliction": "折磨；痛苦"
+  },
+  {
+    "flare": "突然加剧"
+  },
+  {
+    "diphtheria": "白喉"
+  },
+  {
+    "tuberculosis": "结核病"
+  },
+  {
+    "scarlet fever": "猩红热"
+  },
+  {
+    "quip": "说俏皮话；讥讽"
+  },
+  {
+    "snapshot": "简要说明；简述"
+  },
+  {
+    "rev": "加速"
+  },
+  {
+    "surveillance": "监视；监督"
+  },
+  {
+    "cholera": "霍乱"
+  },
+  {
+    "dengue": "登革热"
+  },
+  {
+    "yellow fever": "黄热病"
+  },
+  {
+    "plague": "瘟疫"
+  },
+  {
+    "bubonic plague": "腺鼠疫；黑死病"
+  },
+  {
+    "parochial": "偏狭的"
+  },
+  {
+    "pathogenic": "致病的"
+  },
+  {
+    "microbe": "微生物"
+  },
+  {
+    "interim": "暂时的；临时的"
+  },
+  {
+    "venue": "地点"
+  },
+  {
+    "drug resistance": "抗药性"
+  },
+  {
+    "bug": "病菌"
+  },
+  {
+    "lineage": "谱系；血统"
+  },
+  {
+    "hitch": "搭便车旅行"
+  },
+  {
+    "HIV": "艾滋病病毒"
+  },
+  {
+    "immunocompromised": "免疫功能不全的"
+  },
+  {
+    "rekindle": "重新激起"
+  },
+  {
+    "muzzled": "不让说话的"
+  },
+  {
+    "virulence": "毒性；毒力"
+  },
+  {
+    "pandemic": "大流行病"
+  },
+  {
+    "trinket": "小装饰品"
+  },
+  {
+    "antigen": "抗原"
+  },
+  {
+    "immune": "免疫的"
+  },
+  {
+    "myriad": "无数的"
+  },
+  {
+    "infirm": "体弱的"
+  },
+  {
+    "vigilance": "警惕；警觉"
+  },
+  {
+    "infernal": "地狱般的；坏透的"
+  },
+  {
+    "crumble": "崩溃；瓦解"
+  },
+  {
+    "whooping cough": "百日咳"
+  },
+  {
+    "deteriorate": "恶化"
+  },
+  {
+    "exotic": "外国的"
+  },
+  {
+    "malaria": "疟疾"
+  },
+  {
+    "blight": "枯萎病；使……遭受枯萎病；毁坏"
+  },
+  {
+    "blip": "光点"
+  },
+  {
+    "crisp": "干脆利落的"
+  },
+  {
+    "spar": "练拳"
+  },
+  {
+    "duck": "急速低头"
+  },
+  {
+    "dodge": "闪开"
+  },
+  {
+    "tornado": "龙卷风；旋风"
+  },
+  {
+    "surge": "激增"
+  },
+  {
+    "adrenaline": "肾上腺素"
+  },
+  {
+    "tournament": "锦标赛"
+  },
+  {
+    "residency": "住院医生实习期"
+  },
+  {
+    "internist": "内科医生"
+  },
+  {
+    "chronic": "慢性的"
+  },
+  {
+    "autoimmune": "自身免疫的"
+  },
+  {
+    "stamina": "毅力；耐力"
+  },
+  {
+    "bout": "发作；发病期"
+  },
+  {
+    "acuity": "敏锐"
+  },
+  {
+    "multiple sclerosis": "多发性硬化（症）"
+  },
+  {
+    "assault": "攻击；袭击"
+  },
+  {
+    "copolymer": "共聚物"
+  },
+  {
+    "transient": "短暂的"
+  },
+  {
+    "pharmacotherapy": "药物疗法"
+  },
+  {
+    "tilt": "倾斜"
+  },
+  {
+    "recline": "（使）斜倚；向后靠"
+  },
+  {
+    "bedridden": "卧床不起的"
+  },
+  {
+    "experimentation": "实验"
+  },
+  {
+    "demise": "死亡"
+  },
+  {
+    "optimal": "最佳的；最理想的"
+  },
+  {
+    "neurodegeneration": "神经退行性病变"
+  },
+  {
+    "dementia": "痴呆"
+  },
+  {
+    "mitochondrial": "线粒体的"
+  },
+  {
+    "immerse": "潜心于"
+  },
+  {
+    "cellular": "细胞的"
+  },
+  {
+    "physiology": "生理学"
+  },
+  {
+    "biochemistry": "生物化学"
+  },
+  {
+    "neurophysiology": "神经生理学"
+  },
+  {
+    "nutrient": "营养素"
+  },
+  {
+    "omega-3 fatty acid": "ω-3脂肪酸"
+  },
+  {
+    "alpha lipoic acid": "α-硫辛酸"
+  },
+  {
+    "coenzyme Q": "辅酶Q"
+  },
+  {
+    "L-carnitine": "L-肉碱；左旋肉碱"
+  },
+  {
+    "metamorphosis": "彻底的变化；质变"
+  },
+  {
+    "neuromuscular": "神经肌肉的"
+  },
+  {
+    "cerebral": "大脑的"
+  },
+  {
+    "palsy": "麻痹；瘫痪"
+  },
+  {
+    "therapist": "治疗学家"
+  },
+  {
+    "endorphin": "内啡肽"
+  },
+  {
+    "epiphany": "顿悟"
+  },
+  {
+    "sulfur amino acid": "含硫氨基酸"
+  },
+  {
+    "kelp": "大型褐藻"
+  },
+  {
+    "iodine": "碘"
+  },
+  {
+    "resveratrol": "白藜芦醇"
+  },
+  {
+    "flavonoid": "类黄酮"
+  },
+  {
+    "dietician": "营养学家；膳食学家"
+  },
+  {
+    "allergy": "过敏"
+  },
+  {
+    "neurological": "神经学的；神经病学的"
+  },
+  {
+    "abdominal": "腹部的"
+  },
+  {
+    "gluten": "麸质；谷蛋白"
+  },
+  {
+    "mercury": "汞；水银"
+  },
+  {
+    "herbicide": "除草剂"
+  },
+  {
+    "atrazine": "阿特拉津；莠去津"
+  },
+  {
+    "pesticide": "杀虫剂"
+  },
+  {
+    "nucleotide": "核苷酸"
+  },
+  {
+    "polymorphism": "多态性"
+  },
+  {
+    "toxin": "毒素"
+  },
+  {
+    "excrete": "排泄；分泌"
+  },
+  {
+    "methylated": "甲基化的"
+  },
+  {
+    "folate": "叶酸"
+  },
+  {
+    "descent": "变糟；恶化"
+  },
+  {
+    "stun": "使震惊"
+  },
+  {
+    "angina": "心绞痛"
+  },
+  {
+    "intervention": "介入；干预"
+  },
+  {
+    "autoimmunity": "自身免疫"
+  },
+  {
+    "harmonize": "协调；使……和谐"
+  },
+  {
+    "complementary": "补足的；补充的"
+  },
+  {
+    "insurer": "承保人；保险公司"
+  },
+  {
+    "benefit": "保险金；保险赔偿"
+  },
+  {
+    "botanical": "植物性药材"
+  },
+  {
+    "efficacy": "效能；有效性"
+  },
+  {
+    "concurrently": "同时地"
+  },
+  {
+    "merger": "合并"
+  },
+  {
+    "acupuncture": "针刺疗法；针术"
+  },
+  {
+    "herb": "草药"
+  },
+  {
+    "massage": "按摩；推拿"
+  },
+  {
+    "shed light on": "使某事显得非常清楚；使易于理解"
+  },
+  {
+    "adjunct": "辅助的"
+  },
+  {
+    "ascertain": "弄清；查明"
+  },
+  {
+    "chemotherapy": "化疗"
+  },
+  {
+    "nausea": "恶心；呕吐感"
+  },
+  {
+    "vomit": "呕吐"
+  },
+  {
+    "rehabilitation": "康复"
+  },
+  {
+    "menstrual": "月经的"
+  },
+  {
+    "cramp": "绞痛"
+  },
+  {
+    "tennis elbow": "肘部发炎；网球肘"
+  },
+  {
+    "fibromyalgia": "纤维肌痛"
+  },
+  {
+    "myofascial": "肌筋膜"
+  },
+  {
+    "osteoarthritis": "骨关节炎"
+  },
+  {
+    "carpal": "腕的"
+  },
+  {
+    "syndrome": "综合征"
+  },
+  {
+    "carpal tunnel syndrome": "腕管综合征"
+  },
+  {
+    "asthma": "哮喘；气喘"
+  },
+  {
+    "frame": "表达"
+  },
+  {
+    "rigor": "严密；缜密；严谨"
+  },
+  {
+    "akin": "类似的；同类的"
+  },
+  {
+    "modality": "治疗方式"
+  },
+  {
+    "elucidate": "阐明；说明"
+  },
+  {
+    "resonance": "共振"
+  },
+  {
+    "positron": "正电子"
+  },
+  {
+    "tomography": "体层摄影（术）"
+  },
+  {
+    "photon": "光子"
+  },
+  {
+    "magnetoencephalography": "脑磁波描记（术）"
+  },
+  {
+    "neuroanatomic": "神经解剖学的"
+  },
+  {
+    "neurophysiological": "神经生理学的"
+  },
+  {
+    "analgesia": "止痛"
+  },
+  {
+    "gastrointestinal": "胃肠的"
+  },
+  {
+    "immunological": "免疫学的"
+  },
+  {
+    "cardiovascular": "心血管的"
+  },
+  {
+    "outpatient": "门诊病人"
+  },
+  {
+    "hospice": "安养院，善终院；善终医护"
+  },
+  {
+    "array": "大批；一系列"
+  },
+  {
+    "complication": "并发症"
+  },
+  {
+    "cohort": "队列；群组"
+  },
+  {
+    "generic": "普通的"
+  },
+  {
+    "hypothesis": "假设；假说"
+  },
+  {
+    "synthesis": "综合"
+  },
+  {
+    "stringent": "严格的；严厉的"
+  },
+  {
+    "practitioner": "从业者（尤指医师、律师）"
+  },
+  {
+    "intrinsic": "本质的；固有的"
+  },
+  {
+    "mechanistic": "机制的"
+  },
+  {
+    "systemic": "全身的；系统的"
+  },
+  {
+    "holistic": "整体的"
+  },
+  {
+    "healthspan": "健康寿命"
+  },
+  {
+    "projection": "推测；推断"
+  },
+  {
+    "pulmonary": "肺的"
+  },
+  {
+    "reformulate": "再形成；再制订"
+  },
+  {
+    "dosage": "剂量"
+  },
+  {
+    "administer": "给予（药物或治疗）"
+  },
+  {
+    "unrelenting": "（糟糕的事情）持续的，未得到缓和的"
+  },
+  {
+    "phenotype": "表现型；表型；显型"
+  },
+  {
+    "intricately": "精细地；复杂地"
+  },
+  {
+    "primordial": "根本的；基本的"
+  },
+  {
+    "reversal": "逆转"
+  },
+  {
+    "portend": "预示；预兆"
+  },
+  {
+    "mortality": "死亡率"
+  },
+  {
+    "predispose": "使易患某种疾病；使易受（某种情况）影响"
+  },
+  {
+    "facet": "某一方面"
+  },
+  {
+    "suffice": "足够"
+  },
+  {
+    "suffice to say": "无须多说"
+  },
+  {
+    "pragmatic": "实际的；务实的"
+  },
+  {
+    "dichotomous": "二分的"
+  },
+  {
+    "irrefutable": "不可辩驳的"
+  },
+  {
+    "overarching": "包罗万象的"
+  },
+  {
+    "debilitate": "使衰弱"
+  },
+  {
+    "synergize": "协同增效"
+  },
+  {
+    "polypill": "复方制剂；多效药"
+  },
+  {
+    "up-titration": "向上滴定"
+  },
+  {
+    "align": "与……一致"
+  },
+  {
+    "sedentary": "久坐不动的；不活动的"
+  },
+  {
+    "instantaneous": "瞬间的；即刻的"
+  },
+  {
+    "pragmatism": "实用主义"
+  },
+  {
+    "reactionary": "极端保守的"
+  },
+  {
+    "entrenchment": "（态度、信念等的）牢固确立"
+  },
+  {
+    "eligible": "合格的；符合条件的"
+  }
+]

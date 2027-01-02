@@ -1,0 +1,602 @@
+[
+  {
+    "choice": "interact",
+    "answer": "interact",
+    "stem": "Depression and anxiety are common mental disorders that have an impact on our ability to lead our lives and ____ with others.",
+    "key": "u1-1"
+  },
+  {
+    "choice": "concept",
+    "answer": "concept",
+    "stem": "From the results of their study, they have proposed the new ____ of cancer chemoprevention, “clonal deletion” and “clonal inhibition.”",
+    "key": "u1-2"
+  },
+  {
+    "choice": "potentially",
+    "answer": "potentially",
+    "stem": "High amounts of intrapuscular (肌内的) proteins entering into the blood stream are ____ harmful to kidneys.",
+    "key": "u1-3"
+  },
+  {
+    "choice": "concentrate",
+    "answer": "concentrated",
+    "stem": "Many studies have ____ on the mechanism of hepatocyte (肝细胞) regeneration following liver damage.",
+    "key": "u1-4"
+  },
+  {
+    "choice": "resolve",
+    "answer": "resolved",
+    "stem": "Not all of the challenges encountered in their experiment can be fully ____, but they have answered the basic questions.",
+    "key": "u1-5"
+  },
+  {
+    "choice": "generate",
+    "answer": "generate",
+    "stem": "One of the best ways to ____ innovative ideas is to engage in activities that force you to think beyond the status quo.",
+    "key": "u1-6"
+  },
+  {
+    "choice": "proceed",
+    "answer": "proceeded",
+    "stem": "Participants ____ to the next phase of the study after meeting the inclusion criteria.",
+    "key": "u1-7"
+  },
+  {
+    "choice": "require",
+    "answer": "require",
+    "stem": "Scientific studies ____ a testable hypothesis, which is a statement that can be verified as true or false after repeated trials.",
+    "key": "u1-8"
+  },
+  {
+    "choice": "outcome",
+    "answer": "outcome",
+    "stem": "The baseline is established first, so that effects of new treatments can be compared with expected ____ without therapy.",
+    "key": "u1-9"
+  },
+  {
+    "choice": "consultation",
+    "answer": "consultation",
+    "stem": "The ____ with the doctor lasts one hour, during which a full medical checkup is carried out.",
+    "key": "u1-10"
+  },
+  {
+    "choice": "process",
+    "answer": "process",
+    "stem": "The development of a disease is complicated, and stress and environmental factors can accelerate this ____.",
+    "key": "u1-11"
+  },
+  {
+    "choice": "accuracy",
+    "answer": "accuracy",
+    "stem": "The new approach enables scientists to “cut and paste” DNA data with great ____.",
+    "key": "u1-12"
+  },
+  {
+    "choice": "indicate",
+    "answer": "indicated",
+    "stem": "The results of the statistical survey ____ that the average life expectancy in China rose to 77.93 years in 2022, against 35 years in 1949, a huge achievement largely attributable to the country's economic growth.",
+    "key": "u1-13"
+  },
+  {
+    "choice": "mentally",
+    "answer": "mentally",
+    "stem": "The results of the study revealed that voluntary home-based caregivers felt physically and ____ exhausted because of the caring activities.",
+    "key": "u1-14"
+  },
+  {
+    "choice": "integrate",
+    "answer": "integrate",
+    "stem": "The teachers not only need to teach the students the basics but also need to ____ updated technology in their classroom.",
+    "key": "u1-15"
+  },
+  {
+    "choice": "document",
+    "answer": "documented",
+    "stem": "The details of medication and adverse reactions, if any, must be thoroughly ____ in the patient's chart.",
+    "key": "u1-16"
+  },
+  {
+    "choice": "stressful",
+    "answer": "stressful",
+    "stem": "This article explores the health impacts of stress and discusses nutritional support for a(n) ____ lifestyle.",
+    "key": "u1-17"
+  },
+  {
+    "choice": "evaluate",
+    "answer": "evaluate",
+    "stem": "This study aims to ____ the relationship between physical health, psychosocial risk factors and work engagement among Chinese women in municipal work units.",
+    "key": "u1-18"
+  },
+  {
+    "choice": "perspective",
+    "answer": "perspective",
+    "stem": "This study describes the illness experience of dementia (痴呆) from the patient's ____.",
+    "key": "u1-19"
+  },
+  {
+    "choice": "maintenance",
+    "answer": "maintenance",
+    "stem": "Those who do not regularly participate in physical exercise find the ____ of the good health of body joints a very hard battle to win.",
+    "key": "u1-20"
+  },
+  {
+    "choice": "devote",
+    "answer": "devoted",
+    "stem": "Radiation oncology is a specialty ____ to the treatment of cancer using radiation to kill cancer cells, shrink tumors, and provide relief of certain cancer-related symptoms.",
+    "key": "u2-1"
+  },
+  {
+    "choice": "involve",
+    "answer": "involves",
+    "stem": "Quality of care is a cooperative effort that ____ patients, doctors, nurses and other healthcare professionals, as well as institutions.",
+    "key": "u2-2"
+  },
+  {
+    "choice": "shift",
+    "answer": "shift",
+    "stem": "The ____ in lifestyle from traditional to more convenient living is the biggest challenge in weight control.",
+    "key": "u2-3"
+  },
+  {
+    "choice": "communication",
+    "answer": "communication",
+    "stem": "The newly developed guidelines are intended to improve the ____ between the patients and doctors regarding the effectiveness and safety of pain treatment.",
+    "key": "u2-4"
+  },
+  {
+    "choice": "monitor",
+    "answer": "monitored",
+    "stem": "Disease surveillance is an epidemiological practice by which the spread of disease is ____ in order to establish patterns of progression.",
+    "key": "u2-5"
+  },
+  {
+    "choice": "community",
+    "answer": "community",
+    "stem": "Building awareness of the social benefit of clinical research in both the public and the medical ____ is of great importance both for the individual trial and for the clinical trial industry as a whole.",
+    "key": "u2-6"
+  },
+  {
+    "choice": "objective",
+    "answer": "objective",
+    "stem": "The ____ of the study was to find the prevalence and risk factors of hypertension among the adults in rural China.",
+    "key": "u2-7"
+  },
+  {
+    "choice": "survive",
+    "answer": "survive",
+    "stem": "The conjoined twins' parents rejected the option to separate them because the doctors said it was likely that both would not ____ the operation.",
+    "key": "u2-8"
+  },
+  {
+    "choice": "constantly",
+    "answer": "constantly",
+    "stem": "Skin diseases can have a huge impact on a patient's life. In this case, the skin was ____ red, dry, and scaly (脱皮的), especially when the weather was hot.",
+    "key": "u2-9"
+  },
+  {
+    "choice": "establish",
+    "answer": "established",
+    "stem": "Geriatric medicine (老年医学) is a firmly ____ specialty in its own right, inspired by the aging-associated impairments that are not really focused on in other subspecialties of medicine.",
+    "key": "u2-10"
+  },
+  {
+    "choice": "infrastructure",
+    "answer": "infrastructure",
+    "stem": "China has invested much in health research, translational medicine, and a modern information ____ in healthcare delivery.",
+    "key": "u2-11"
+  },
+  {
+    "choice": "estimate",
+    "answer": "estimated",
+    "stem": "It is ____ that as many as 60,000 adults die each year from vaccine-preventable diseases.",
+    "key": "u2-12"
+  },
+  {
+    "choice": "coordinate",
+    "answer": "coordinate",
+    "stem": "Two main body systems ____ homeostatic (体内平衡的) regulation — the nervous system and the endocrine (内分泌的) system.",
+    "key": "u2-13"
+  },
+  {
+    "choice": "potential",
+    "answer": "potential",
+    "stem": "The combination of medical diagnostic imaging with 3D printing has great ____ in clinical application.",
+    "key": "u2-14"
+  },
+  {
+    "choice": "significantly",
+    "answer": "significantly",
+    "stem": "Compared to the placebo subjects, the group treated with the drug showed ____ greater improvement in health.",
+    "key": "u2-15"
+  },
+  {
+    "choice": "focus",
+    "answer": "focus",
+    "stem": "Occupational health services began to ____ more on injuries to the workers in the work setting than on family-member services in the home.",
+    "key": "u2-16"
+  },
+  {
+    "choice": "target",
+    "answer": "target",
+    "stem": "Before you begin to write your research article, it is essential to have a clear idea about the intended readers and the ____ journals that generally publish such studies.",
+    "key": "u2-17"
+  },
+  {
+    "choice": "capable",
+    "answer": "capable",
+    "stem": "The newly introduced drugs are synthetic substances ____ of killing bacteria or retarding their growth.",
+    "key": "u2-18"
+  },
+  {
+    "choice": "likewise",
+    "answer": "Likewise",
+    "stem": "What a person eats has a huge impact on the development of a good number of diseases. ____, diet is extremely important in the prevention and treatment of cancer.",
+    "key": "u2-19"
+  },
+  {
+    "choice": "identify",
+    "answer": "identify",
+    "stem": "This study aimed to ____ risk factors associated with common chronic diseases among people aged 50 years and over in Shanghai.",
+    "key": "u2-20"
+  },
+  {
+    "choice": "occur",
+    "answer": "occur",
+    "stem": "With the speed of air travel today, public health experts believe an influenza pandemic could spread much more quickly. A pandemic can ____ in waves.",
+    "key": "u3-1"
+  },
+  {
+    "choice": "eliminate",
+    "answer": "eliminated",
+    "stem": "Today, smallpox is considered to have been ____ worldwide. Inoculation (疫苗接种) has brought it under control.",
+    "key": "u3-2"
+  },
+  {
+    "choice": "academic",
+    "answer": "academic",
+    "stem": "This course focuses on helping students improve their oral communication skills for ____ and daily life.",
+    "key": "u3-3"
+  },
+  {
+    "choice": "guarantee",
+    "answer": "guarantee",
+    "stem": "There is no ____ that medical information online is accurate, let alone helpful. In medicine and in other matters, wrong information can be dangerous.",
+    "key": "u3-4"
+  },
+  {
+    "choice": "institutional",
+    "answer": "institutional",
+    "stem": "The research should conform to and abide by all applicable ethical principles and federal, state and ____ regulations.",
+    "key": "u3-5"
+  },
+  {
+    "choice": "impact",
+    "answer": "impact",
+    "stem": "The lack of social protection of the underprivileged has exerted a huge ____ on access to health care, generating breaches in equity and human rights.",
+    "key": "u3-6"
+  },
+  {
+    "choice": "supplement",
+    "answer": "supplements",
+    "stem": "The hospice has agreed to design and provide for care, services, and necessary medical ____ related to the terminal illness.",
+    "key": "u3-7"
+  },
+  {
+    "choice": "restore",
+    "answer": "restore",
+    "stem": "The basic principles of reconstruction are to ____ basic function and physiology, preserve cosmetic subunits, and minimize disfigurement.",
+    "key": "u3-8"
+  },
+  {
+    "choice": "option",
+    "answer": "options",
+    "stem": "Some patients believe it violates informed consent when the doctor provides a treatment recommendation, as opposed to simply presenting all the ____ available.",
+    "key": "u3-9"
+  },
+  {
+    "choice": "recovery",
+    "answer": "Recovery",
+    "stem": "____ from a traumatic brain injury is a long, difficult process. It is emotionally draining for both the patient and the patient's family.",
+    "key": "u3-10"
+  },
+  {
+    "choice": "supplement",
+    "answer": "supplements",
+    "stem": "Advertisements of nutritional ____ and sports drinks at major sporting events are misleading consumers into thinking these products are beneficial.",
+    "key": "u3-11"
+  },
+  {
+    "choice": "access",
+    "answer": "access",
+    "stem": "The Chinese government pursues a proactive national strategy to ensure that the entire elderly population has ____ to basic elderly care.",
+    "key": "u3-12"
+  },
+  {
+    "choice": "protocol",
+    "answer": "protocol",
+    "stem": "In TCM, the treatment ____ may combine acupuncture, a variety of herbal extracts, and nutrient medicines.",
+    "key": "u3-13"
+  },
+  {
+    "choice": "exposure",
+    "answer": "exposure",
+    "stem": "In order to eliminate viral transmission, direct ____ to the infected patient must be avoided.",
+    "key": "u3-14"
+  },
+  {
+    "choice": "precise",
+    "answer": "precise",
+    "stem": "Huntington's disease is named after Dr. George Huntington, who first published a(n) ____ description of the symptoms and course of the disease.",
+    "key": "u3-15"
+  },
+  {
+    "choice": "ultimately",
+    "answer": "ultimately",
+    "stem": "From early times, the history of medicine has been riddled with therapies that have sometimes existed for centuries but have ____ proven to be ineffective.",
+    "key": "u3-16"
+  },
+  {
+    "choice": "convince",
+    "answer": "convince",
+    "stem": "Despite our best efforts, we were unable to ____ the doctors to get the patient home to continue her recovery after her surgery.",
+    "key": "u3-17"
+  },
+  {
+    "choice": "function",
+    "answer": "functions",
+    "stem": "Certain brain ____ are solely human. Language is a prime example. Although animals communicate with sounds and movements, only human beings can talk and write.",
+    "key": "u3-18"
+  },
+  {
+    "choice": "intensive",
+    "answer": "intensive",
+    "stem": "A stay in the ____ care unit, although potentially life-saving, may cause considerable discomfort to patients.",
+    "key": "u3-19"
+  },
+  {
+    "choice": "decline",
+    "answer": "decline",
+    "stem": "A new report found that out-of-pocket healthcare spending has been on the ____ since the year 2000.",
+    "key": "u3-20"
+  },
+  {
+    "choice": "majority",
+    "answer": "majority",
+    "stem": "On the evaluation forms, a large ____ of the participants indicated that the workshop had met their expectations.",
+    "key": "u4-1"
+  },
+  {
+    "choice": "evidence",
+    "answer": "evidence",
+    "stem": "There is a growing body of ____ that traditional Chinese medicine has great potential as candidate drugs for many types of cancer.",
+    "key": "u4-2"
+  },
+  {
+    "choice": "paradigm",
+    "answer": "paradigm",
+    "stem": "Telehealth is believed to be a powerful tool for improving access to health care for patients and a new ____, i.e., a new model, of care delivery.",
+    "key": "u4-3"
+  },
+  {
+    "choice": "media",
+    "answer": "media",
+    "stem": "The local and international ____ play a vital role as the link between health workers and the larger public.",
+    "key": "u4-4"
+  },
+  {
+    "choice": "hypothesis",
+    "answer": "hypothesis",
+    "stem": "To support the ____ proposed in the introduction, the experiment was broken into stages.",
+    "key": "u4-5"
+  },
+  {
+    "choice": "series",
+    "answer": "series",
+    "stem": "A ____ of studies has been conducted to find out if high doses of vitamins are helpful in warding off disease.",
+    "key": "u4-6"
+  },
+  {
+    "choice": "principle",
+    "answer": "principles",
+    "stem": "Medical ethics is based on a series of ethical ____ that are particularly relevant to medical practice and patient care.",
+    "key": "u4-7"
+  },
+  {
+    "choice": "conference",
+    "answer": "conference",
+    "stem": "About 200 participants from a dozen countries attended the ____ hosted by the Center for Stem Cell Biology.",
+    "key": "u4-8"
+  },
+  {
+    "choice": "innovative",
+    "answer": "innovative",
+    "stem": "The professor adopted a(n) ____ approach to developing the reflective skills of medical students.",
+    "key": "u4-9"
+  },
+  {
+    "choice": "corresponding",
+    "answer": "corresponding",
+    "stem": "Read each question carefully and tick the ____ response.",
+    "key": "u4-10"
+  },
+  {
+    "choice": "analysis",
+    "answer": "analysis",
+    "stem": "A questionnaire was carried out and the reliability and validity of the questionnaire were checked with statistical ____.",
+    "key": "u4-11"
+  },
+  {
+    "choice": "assessment",
+    "answer": "assessment",
+    "stem": "The use of placebos is a standard control component of most clinical trials which attempt to make quantitative ____ of the efficacy of medicinal drugs.",
+    "key": "u4-12"
+  },
+  {
+    "choice": "facilitate",
+    "answer": "facilitates",
+    "stem": "The workshop ____ the understanding of the complementarity of trade and health disciplines.",
+    "key": "u4-13"
+  },
+  {
+    "choice": "data",
+    "answer": "data",
+    "stem": "The quantitative ____ collected were then subjected to analysis in stage six of the protocol using SPSS version 14.0 computer software.",
+    "key": "u4-14"
+  },
+  {
+    "choice": "ongoing",
+    "answer": "ongoing",
+    "stem": "The ____ debate regarding euthanasia represents a discussion with no clear resolution.",
+    "key": "u4-15"
+  },
+  {
+    "choice": "practitioner",
+    "answer": "practitioners",
+    "stem": "We train students to become the doctors of the future, ____ dedicated to understanding the whole person physically, emotionally, and spiritually.",
+    "key": "u4-16"
+  },
+  {
+    "choice": "theory",
+    "answer": "theory",
+    "stem": "Public health, both in ____ and in practice, requires a commitment to a collective approach to well-being.",
+    "key": "u4-17"
+  },
+  {
+    "choice": "selection",
+    "answer": "selection",
+    "stem": "The ____ of participants for clinical trials is a critical step in study design, because it affects the generalizability of recommendations made on the basis of trial results.",
+    "key": "u4-18"
+  },
+  {
+    "choice": "consensus",
+    "answer": "consensus",
+    "stem": "Despite much research over many decades, no ____ has been reached regarding the etiology (病因) of this disease.",
+    "key": "u4-19"
+  },
+  {
+    "choice": "investigate",
+    "answer": "investigate",
+    "stem": "We conducted the present study to ____ the effects of smoking cessation (戒烟) on changes in blood pressure and incidence of hypertension.",
+    "key": "u4-20"
+  },
+  {
+    "choice": "demonstrate",
+    "answer": "demonstrated",
+    "stem": "Several studies presented at the workshop ____ interesting findings in relation to sleep and diabetes.",
+    "key": "u5-1"
+  },
+  {
+    "choice": "minimal",
+    "answer": "minimal",
+    "stem": "The smallest dosage of a particular drug that produces a specified effect in an organism is also called ____ effective dosage.",
+    "key": "u5-2"
+  },
+  {
+    "choice": "contrary",
+    "answer": "contrary",
+    "stem": "It is ____ to the widely accepted view among public health advocates, the industry has underplayed the impact of alcohol marketing on youths.",
+    "key": "u5-3"
+  },
+  {
+    "choice": "foundation",
+    "answer": "foundation",
+    "stem": "Mendel's work laid the ____ for the study of modern genetics.",
+    "key": "u5-4"
+  },
+  {
+    "choice": "conclusion",
+    "answer": "conclusion",
+    "stem": "The investigators are awaiting the results of the clinical trials to draw the final ____ on the efficacy of the new drug.",
+    "key": "u5-5"
+  },
+  {
+    "choice": "link",
+    "answer": "link",
+    "stem": "The ____ between lifestyle and health is often underestimated.",
+    "key": "u5-6"
+  },
+  {
+    "choice": "consist",
+    "answer": "consists",
+    "stem": "This sample population ____ of two groups: 202 control subjects and 675 patients who were suspected of having acute appendicitis.",
+    "key": "u5-7"
+  },
+  {
+    "choice": "previously",
+    "answer": "previously",
+    "stem": "The correlation analysis revealed that subjective happiness was negatively associated with negative emotional traits, as ____ reported.",
+    "key": "u5-8"
+  },
+  {
+    "choice": "variable",
+    "answer": "variable",
+    "stem": "Salt balance is maintained by constantly adjusting salt output in the urine to match ____ salt intake.",
+    "key": "u5-9"
+  },
+  {
+    "choice": "mutually",
+    "answer": "mutually",
+    "stem": "Symbiosis (共生) is the process that occurs when two different organisms live together to form a(n) ____ beneficial partnership.",
+    "key": "u5-10"
+  },
+  {
+    "choice": "procedure",
+    "answer": "procedure",
+    "stem": "A good experimental ____ is so detailed and complete that it lets someone else duplicate your experiment exactly.",
+    "key": "u5-11"
+  },
+  {
+    "choice": "affect",
+    "answer": "affect",
+    "stem": "The scientific community has not reached a consensus on the risks of cell phone use, but research suggests long-term, extensive use may ____ health.",
+    "key": "u5-12"
+  },
+  {
+    "choice": "definition",
+    "answer": "definition",
+    "stem": "In 1946, WHO gave a new ____ of health that extended the challenges for physicians.",
+    "key": "u5-13"
+  },
+  {
+    "choice": "initiate",
+    "answer": "initiated",
+    "stem": "Although I ____ the research project, I negotiated with the school and community leaders on the processes and outcomes.",
+    "key": "u5-14"
+  },
+  {
+    "choice": "consume",
+    "answer": "consumes",
+    "stem": "Basal metabolism produces heat as the body ____ energy to maintain basic life functions.",
+    "key": "u5-15"
+  },
+  {
+    "choice": "proportion",
+    "answer": "proportion",
+    "stem": "The provision of quality-assured healthcare services for the elderly is among the top priorities of the Chinese government as the ____ of the aging population increases.",
+    "key": "u5-16"
+  },
+  {
+    "choice": "element",
+    "answer": "elements",
+    "stem": "Most youth grow up in environments that support healthy development. However, some youth lack the essential ____ for growth.",
+    "key": "u5-17"
+  },
+  {
+    "choice": "precision",
+    "answer": "precision",
+    "stem": "Knowing which genes are involved in a particular patient's disease can allow treatments to be deployed with greater ____.",
+    "key": "u5-18"
+  },
+  {
+    "choice": "context",
+    "answer": "context",
+    "stem": "To place the research in proper ____, the introduction should contain a brief summary of the previous research in the area covered by the study.",
+    "key": "u5-19"
+  },
+  {
+    "choice": "significant",
+    "answer": "significant",
+    "stem": "No statistically ____ differences were observed between the study group and control group.",
+    "key": "u5-20"
+  }
+]

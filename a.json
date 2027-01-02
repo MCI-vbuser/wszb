@@ -1,0 +1,653 @@
+[
+  {
+    "id": "u1-01",
+    "template": "______ overload",
+    "chinese": "神经超载",
+    "answer": "neuron",
+    "blanked_part": 0
+  },
+  {
+    "id": "u1-02",
+    "template": "typical office ______",
+    "chinese": "典型的诊所就诊",
+    "answer": "visit",
+    "blanked_part": 2
+  },
+  {
+    "id": "u1-03",
+    "template": "DEXA ______",
+    "chinese": "双能X线吸收扫描",
+    "answer": "scan",
+    "blanked_part": 1
+  },
+  {
+    "id": "u1-04",
+    "template": "medical ______",
+    "chinese": "行医",
+    "answer": "practice",
+    "blanked_part": 1
+  },
+  {
+    "id": "u1-05",
+    "template": "health ______",
+    "chinese": "健康保持",
+    "answer": "maintenance",
+    "blanked_part": 1
+  },
+  {
+    "id": "u1-06",
+    "template": "PAP ______",
+    "chinese": "巴氏涂片试验",
+    "answer": "smear",
+    "blanked_part": 1
+  },
+  {
+    "id": "u1-07",
+    "template": "______ report",
+    "chinese": "乳房X线检查报告",
+    "answer": "mammogram",
+    "blanked_part": 0
+  },
+  {
+    "id": "u1-08",
+    "template": "refill a(n) ______",
+    "chinese": "根据处方再配药",
+    "answer": "prescription",
+    "blanked_part": 2
+  },
+  {
+    "id": "u1-09",
+    "template": "______ examination",
+    "chinese": "体检",
+    "answer": "physical",
+    "blanked_part": 0
+  },
+  {
+    "id": "u1-10",
+    "template": "perpetual ______",
+    "chinese": "永久的恐慌",
+    "answer": "panic",
+    "blanked_part": 1
+  },
+  {
+    "id": "u1-11",
+    "template": "______ physician",
+    "chinese": "执业医生",
+    "answer": "practicing",
+    "blanked_part": 0
+  },
+  {
+    "id": "u1-12",
+    "template": "paracetamol ______",
+    "chinese": "扑热息痛药片",
+    "answer": "tablets",
+    "blanked_part": 1
+  },
+  {
+    "id": "u1-13",
+    "template": "______ cap",
+    "chinese": "防孩子打开的盖子",
+    "answer": "childproof",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-01",
+    "template": "______ disease",
+    "chinese": "再现疾病",
+    "answer": "re-emerging",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-02",
+    "template": "new flu ______",
+    "chinese": "新流感变种",
+    "answer": "strains",
+    "blanked_part": 2
+  },
+  {
+    "id": "u2-03",
+    "template": "antibiotic and ______",
+    "chinese": "抗生素和疫苗",
+    "answer": "vaccines",
+    "blanked_part": 2
+  },
+  {
+    "id": "u2-04",
+    "template": "______ fever",
+    "chinese": "猩红热",
+    "answer": "scarlet",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-05",
+    "template": "______ disease",
+    "chinese": "传染病",
+    "answer": "infectious",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-06",
+    "template": "______ disease",
+    "chinese": "新现疾病",
+    "answer": "emerging",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-07",
+    "template": "______ strategy",
+    "chinese": "预防策略",
+    "answer": "prevention",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-08",
+    "template": "bubonic ______",
+    "chinese": "腺鼠疫",
+    "answer": "plague",
+    "blanked_part": 1
+  },
+  {
+    "id": "u2-09",
+    "template": "______ microbe",
+    "chinese": "病原微生物",
+    "answer": "pathogenic",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-10",
+    "template": "drug ______",
+    "chinese": "抗药性",
+    "answer": "resistance",
+    "blanked_part": 1
+  },
+  {
+    "id": "u2-11",
+    "template": "______ of antibiotic therapy",
+    "chinese": "抗生素治疗疗程",
+    "answer": "courses",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-12",
+    "template": "level of ______",
+    "chinese": "毒性水平",
+    "answer": "virulence",
+    "blanked_part": 2
+  },
+  {
+    "id": "u2-13",
+    "template": "flu ______",
+    "chinese": "流感大流行",
+    "answer": "pandemic",
+    "blanked_part": 1
+  },
+  {
+    "id": "u2-14",
+    "template": "surface ______",
+    "chinese": "表面抗原",
+    "answer": "antigens",
+    "blanked_part": 1
+  },
+  {
+    "id": "u2-15",
+    "template": "______ system",
+    "chinese": "免疫系统",
+    "answer": "immune",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-16",
+    "template": "______ shift",
+    "chinese": "基因改变",
+    "answer": "genetic",
+    "blanked_part": 0
+  },
+  {
+    "id": "u2-17",
+    "template": "public health ______",
+    "chinese": "公共卫生基础设施",
+    "answer": "infrastructure",
+    "blanked_part": 2
+  },
+  {
+    "id": "u2-18",
+    "template": "malaria ______",
+    "chinese": "疟疾病例",
+    "answer": "case",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-01",
+    "template": "surge of ______",
+    "chinese": "肾上腺素激增",
+    "answer": "adrenaline",
+    "blanked_part": 2
+  },
+  {
+    "id": "u3-02",
+    "template": "internal medicine ______",
+    "chinese": "内科实习期",
+    "answer": "residency",
+    "blanked_part": 2
+  },
+  {
+    "id": "u3-03",
+    "template": "______ disease",
+    "chinese": "自身免疫疾病",
+    "answer": "autoimmune",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-04",
+    "template": "loss of ______",
+    "chinese": "丧失耐力",
+    "answer": "stamina",
+    "blanked_part": 2
+  },
+  {
+    "id": "u3-05",
+    "template": "______ weakness",
+    "chinese": "短暂的虚弱",
+    "answer": "transient",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-06",
+    "template": "become ______",
+    "chinese": "卧床不起",
+    "answer": "bedridden",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-07",
+    "template": "building ______",
+    "chinese": "基本构件",
+    "answer": "blocks",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-08",
+    "template": "animal ______",
+    "chinese": "动物模型",
+    "answer": "models",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-09",
+    "template": "slow ______",
+    "chinese": "减缓神经退化",
+    "answer": "neurodegeneration",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-10",
+    "template": "______ toxin",
+    "chinese": "排除毒素",
+    "answer": "excrete",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-11",
+    "template": "______ nutrition",
+    "chinese": "优化营养",
+    "answer": "optimize",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-12",
+    "template": "food ______",
+    "chinese": "食物过敏",
+    "answer": "allergies",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-13",
+    "template": "toxic ______",
+    "chinese": "毒素载量",
+    "answer": "load",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-14",
+    "template": "risk of ______",
+    "chinese": "复发危险",
+    "answer": "relapse",
+    "blanked_part": 2
+  },
+  {
+    "id": "u3-15",
+    "template": "physician ______",
+    "chinese": "医生自我实验",
+    "answer": "self-experimentation",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-16",
+    "template": "clinical ______",
+    "chinese": "临床试验",
+    "answer": "trial",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-17",
+    "template": "______ electrical stimulation",
+    "chinese": "神经肌肉电刺激",
+    "answer": "neuromuscular",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-18",
+    "template": "physical ______",
+    "chinese": "理疗师",
+    "answer": "therapist",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-19",
+    "template": "impact of ______",
+    "chinese": "微量营养素的影响",
+    "answer": "micronutrients",
+    "blanked_part": 2
+  },
+  {
+    "id": "u3-20",
+    "template": "brain ______",
+    "chinese": "脑功能",
+    "answer": "function",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-21",
+    "template": "______ acid",
+    "chinese": "氨基酸",
+    "answer": "amino",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-22",
+    "template": "medical ______",
+    "chinese": "医学文献",
+    "answer": "literature",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-23",
+    "template": "registered ______",
+    "chinese": "注册营养师",
+    "answer": "dietitians",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-24",
+    "template": "______ and psychological symptom",
+    "chinese": "神经和心理症状",
+    "answer": "neurological",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-25",
+    "template": "abdominal ______",
+    "chinese": "腹部不适",
+    "answer": "complaints",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-26",
+    "template": "pesticide and ______",
+    "chinese": "杀虫剂和除草剂",
+    "answer": "herbicides",
+    "blanked_part": 2
+  },
+  {
+    "id": "u3-27",
+    "template": "______ medicine",
+    "chinese": "行医",
+    "answer": "practice",
+    "blanked_part": 0
+  },
+  {
+    "id": "u3-28",
+    "template": "blood ______",
+    "chinese": "血压",
+    "answer": "pressure",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-29",
+    "template": "IRB-approved ______",
+    "chinese": "机构审查委员会批准的方案",
+    "answer": "protocol",
+    "blanked_part": 1
+  },
+  {
+    "id": "u3-30",
+    "template": "secondary ______ multiple sclerosis",
+    "chinese": "继发进展型多发性硬化",
+    "answer": "progressive",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-01",
+    "template": "______ medicine",
+    "chinese": "补充医学",
+    "answer": "complementary",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-02",
+    "template": "______ medicine",
+    "chinese": "替代医学",
+    "answer": "alternative",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-03",
+    "template": "medical ______",
+    "chinese": "医疗模式",
+    "answer": "paradigms",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-04",
+    "template": "______ and herb",
+    "chinese": "针刺和草药",
+    "answer": "acupuncture",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-05",
+    "template": "______ treatment",
+    "chinese": "辅助治疗",
+    "answer": "adjunct",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-06",
+    "template": "______ and vomiting",
+    "chinese": "恶心和呕吐",
+    "answer": "nausea",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-07",
+    "template": "______ dental pain",
+    "chinese": "术后牙痛",
+    "answer": "post-operative",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-08",
+    "template": "______ trial",
+    "chinese": "临床试验",
+    "answer": "clinical",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-09",
+    "template": "______ therapy",
+    "chinese": "物理疗法；理疗",
+    "answer": "physical",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-10",
+    "template": "______ modality",
+    "chinese": "治疗方法",
+    "answer": "therapeutic",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-11",
+    "template": "therapeutic ______",
+    "chinese": "治疗干预",
+    "answer": "interventions",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-12",
+    "template": "research ______",
+    "chinese": "研究设计",
+    "answer": "design",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-13",
+    "template": "magnetic ______",
+    "chinese": "磁共振",
+    "answer": "resonance",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-14",
+    "template": "positron ______ tomography",
+    "chinese": "正电子发射体层摄影［术］",
+    "answer": "emission",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-15",
+    "template": "______ effect",
+    "chinese": "止痛效果",
+    "answer": "analgesia",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-16",
+    "template": "biomedical ______",
+    "chinese": "生物医学界",
+    "answer": "establishment",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-17",
+    "template": "______ unit",
+    "chinese": "康复中心",
+    "answer": "rehabilitation",
+    "blanked_part": 0
+  },
+  {
+    "id": "u4-18",
+    "template": "therapeutic ______",
+    "chinese": "治疗策略",
+    "answer": "strategies",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-19",
+    "template": "herbal ______",
+    "chinese": "草药配方",
+    "answer": "formulas",
+    "blanked_part": 1
+  },
+  {
+    "id": "u4-20",
+    "template": "a wide ______ of complications",
+    "chinese": "各式各样的并发症",
+    "answer": "array",
+    "blanked_part": 2
+  },
+  {
+    "id": "u4-21",
+    "template": "______ East-West medicine",
+    "chinese": "中西医结合",
+    "answer": "integrative",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-01",
+    "template": "______ of chronic disease",
+    "chinese": "慢性疾病的发病率",
+    "answer": "incidence",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-02",
+    "template": "______ of chronic disease",
+    "chinese": "慢性疾病的患病率",
+    "answer": "prevalence",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-03",
+    "template": "______ disease",
+    "chinese": "代谢性疾病",
+    "answer": "metabolic",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-04",
+    "template": "optimal ______ dosage",
+    "chinese": "最佳治疗剂量",
+    "answer": "therapeutic",
+    "blanked_part": 1
+  },
+  {
+    "id": "u5-05",
+    "template": "unhealthy living ______",
+    "chinese": "不健康的生活表型",
+    "answer": "phenotype",
+    "blanked_part": 2
+  },
+  {
+    "id": "u5-06",
+    "template": "physical ______",
+    "chinese": "体能活动不足",
+    "answer": "inactivity",
+    "blanked_part": 1
+  },
+  {
+    "id": "u5-07",
+    "template": "______ prevention",
+    "chinese": "初级预防",
+    "answer": "primordial",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-08",
+    "template": "______ medication",
+    "chinese": "处方药",
+    "answer": "prescription",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-09",
+    "template": "______ of disease",
+    "chinese": "疾病的缓解",
+    "answer": "alleviation",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-10",
+    "template": "______ medicine",
+    "chinese": "精准医学",
+    "answer": "precision",
+    "blanked_part": 0
+  },
+  {
+    "id": "u5-11",
+    "template": "______ lifestyle",
+    "chinese": "久坐不动的生活方式",
+    "answer": "sedentary",
+    "blanked_part": 0
+  }
+]
